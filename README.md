@@ -2,7 +2,7 @@
 
 A Wordle-style word game for **MSDOS**, written in 8086 assembly.
 
-![sketch](big_letters_font.png)
+![Wordos in action](assets/wordos.gif)
 
 Six guesses to pin down a hidden five-letter word. Each submitted guess
 colours its tiles the usual way — green (letter in the right spot),
